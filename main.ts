@@ -189,7 +189,7 @@ await runBars({
       orders.length === 0 &&
       state.positions.size === 0 &&
       tradesSeen < 8 &&
-      (tradedBars === 30 || tradedBars === 44 || tradedBars === 58)
+      (tradedBars === 30 || tradedBars === 44 || tradedBars === 58 || tradedBars === 64)
     ) {
       let worst: string | null = null;
       let worstRet = Infinity;
